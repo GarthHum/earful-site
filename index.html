@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Earful: Audio Player. Audiobooks from your own folders, as a library you can browse</title>
-<meta name="description" content="Earful plays audiobooks, shows, films and radio dramas on iPhone, iPad and Mac. Build a catalogue of your own server and browse it by author, series, genre and narrator.">
+<title>Earful: Audio Player. A VoiceOver-first audiobook player for iPhone, iPad and Mac</title>
+<meta name="description" content="A VoiceOver-first audiobook player for iPhone, iPad and Mac. Add your own files, or download inside the app from websites you sign in to.">
 <link rel="icon" href="icon.png" type="image/png">
 <link rel="apple-touch-icon" href="icon.png">
 <link rel="stylesheet" href="style.css">
@@ -17,6 +17,8 @@
     <nav aria-label="Main">
       <ul>
         <li><a href="#features">Features</a></li>
+        <li><a href="#voiceover">VoiceOver</a></li>
+        <li><a href="#books">Adding books</a></li>
         <li><a href="#catalogue">Your server</a></li>
         <li><a href="help.html">Help</a></li>
         <li><a href="#privacy">Privacy</a></li>
@@ -29,8 +31,8 @@
 <div class="hero">
   <div class="wrap">
     <div>
-      <h1>Audiobooks from your own folders, as a library you can browse</h1>
-      <p class="lead">Earful is an audio player for iPhone, iPad and Mac. It turns the folders on your server into a library you can browse by author, series, genre and narrator. It works as well with VoiceOver as it does by sight.</p>
+      <h1>A VoiceOver-first audiobook player</h1>
+      <p class="lead">Earful plays audiobooks on iPhone, iPad and Mac. Add books from your own files, or download them inside the app from websites such as audiovault.net. It has large touch targets, and several actions on books, rows and buttons.</p>
       <p class="note">Have a question, or want to hear when it is ready?</p>
       <p><a class="button" href="mailto:support@earfulaudioplayer.com?subject=Earful">Email Earful support</a></p>
     </div>
@@ -44,24 +46,25 @@
   <div class="wrap">
     <h2 id="features-heading">Main features</h2>
     <ul class="features">
+      <li>VoiceOver first</li>
+      <li>Large touch targets</li>
+      <li>Several actions on books, rows and buttons</li>
+      <li>Adds your own audio files, from the Files app or shared from another app</li>
+      <li>Downloads inside the app from websites you sign in to, such as audiovault.net</li>
+      <li>Free audiobooks from LibriVox</li>
       <li>Plays audiobooks, TV shows, films and radio dramas</li>
       <li>Runs on iPhone, iPad and Mac</li>
-      <li>Made to be used with VoiceOver, or by sight</li>
-      <li>Browses your own FTP or SFTP server by author, series, genre and narrator</li>
-      <li>Free audiobooks from LibriVox</li>
-      <li>Adds your own audio files, from the Files app or shared from another app</li>
-      <li>Downloads from websites you sign in to</li>
       <li>Speed from half to three times normal, and volume up to 200 percent</li>
       <li>Sound options that make poor recordings clearer</li>
       <li>Sleep timer with a warning sound before it stops</li>
       <li>Bookmarks and notes, and your place kept in every book</li>
       <li>Finds chapters by listening, for books in English</li>
-      <li>Previews a book on your server before you download it</li>
       <li>Shelves, ratings and listening stats, with Goodreads import and export</li>
       <li>Book Club list with meeting dates and discussion questions</li>
       <li>iCloud sync between your devices, including the audio if you wish</li>
       <li>Siri, and keyboard shortcuts on the Mac</li>
       <li>Exports a book as a single M4A file</li>
+      <li>Your own FTP or SFTP server, browsed by author, series, genre and narrator</li>
       <li>No accounts, no ads and no tracking</li>
     </ul>
     <p>Earful needs iOS or iPadOS 17 or later, or a Mac. Finding chapters by listening needs iOS 26 or macOS 26.</p>
@@ -69,10 +72,48 @@
   </div>
 </section>
 
+<section id="voiceover" aria-labelledby="voiceover-heading">
+  <div class="wrap">
+    <h2 id="voiceover-heading">VoiceOver first</h2>
+    <p>Earful is designed to be used with VoiceOver. Controls have spoken labels, and times are read out in full.</p>
+
+    <h3>Large touch targets</h3>
+    <p>The main player controls are large buttons at the bottom of the screen: Previous, Next, Back, Play and Forward. Play is the big one in the middle.</p>
+
+    <h3>Several actions on one item</h3>
+    <p>Many books, rows, buttons and titles have extra actions. Move to the item, swipe up or down to the one you want, then double tap. For example:</p>
+    <ul class="checks">
+      <li>On a book in your library: open it, play it, delete its audio or delete the book.</li>
+      <li>On the Bookmarks button: add a bookmark without opening the list.</li>
+      <li>On the Play button: reset or clear the sleep timer.</li>
+    </ul>
+
+    <h3>Swipes and gestures</h3>
+    <p>Speed, volume, your place in the book and your rating change with a swipe up or down. On the player, three-finger swipes skip and move between chapters.</p>
+  </div>
+</section>
+
+<section id="books" aria-labelledby="books-heading">
+  <div class="wrap">
+    <h2 id="books-heading">Getting books into Earful</h2>
+
+    <h3>From your own files</h3>
+    <p>In the Library, choose Add book and pick the file. Or share an audio file from another app and choose Copy to Earful. M4B, M4A, MP3 and other common kinds work, and Earful looks up the details and cover for you.</p>
+
+    <h3>From websites, inside the app</h3>
+    <p>Add a website you use, such as audiovault.net, with your user name and password. The site opens inside Earful, which fills in your sign-in. You press the site's own login button.</p>
+    <p>Choose a download link and Earful catches the file. VoiceOver says Download started, with the name and size. You can go to other apps or lock the screen, and the book is added to your library. A zip of several files, such as a season of episodes, becomes one book with a chapter for each.</p>
+    <p>Only download audio you have the right to use.</p>
+
+    <h3>From LibriVox</h3>
+    <p>Free audiobooks read by volunteers. Browse by author, title or genre, and choose Download and add to library.</p>
+  </div>
+</section>
+
 <section id="catalogue" aria-labelledby="catalogue-heading">
   <div class="wrap">
-    <h2 id="catalogue-heading">From a bunch of folders to a library you can browse</h2>
-    <p>If your audiobooks live on a server, they are probably just folders and file names. That is fine for storing them, and hard for finding something to listen to. You cannot ask a folder for mysteries read by a narrator you like, or for every book in a series, in order.</p>
+    <h2 id="catalogue-heading">Have your own server? Browse it like a library</h2>
+    <p>This part is for people who keep audiobooks on their own FTP or SFTP server. There they are probably just folders and file names. That is fine for storing them, and hard for finding something to listen to. You cannot ask a folder for mysteries read by a narrator you like, or for every book in a series, in order.</p>
     <p>Earful's catalogue fixes that. It reads your server once, looks each book up, and keeps a catalogue you can browse and search from then on, on every one of your devices.</p>
 
     <div class="compare">
@@ -120,16 +161,8 @@
         <p>A long book in one file with no chapters can be listened to, on your own device, for spoken headings such as "Chapter seven", and given chapters of its own. This works for books in English.</p>
       </div>
       <div class="card">
-        <h3>Many places to get books</h3>
-        <p>Your own server, websites you sign in to, LibriVox's free recordings, and files from the Files app or another app's share sheet. Most audio formats play, including m4b, m4a and mp3.</p>
-      </div>
-      <div class="card">
         <h3>On all your devices</h3>
         <p>With iCloud, your library, your place in each book and your bookmarks follow you between iPhone, iPad and Mac. You can also have the audio sent across for you.</p>
-      </div>
-      <div class="card">
-        <h3>Built for VoiceOver</h3>
-        <p>Every control has a spoken label, times are read out in full, and the player can be used by swipes and gestures. It is designed to be used by ear first, and by sight too.</p>
       </div>
       <div class="card">
         <h3>Shelves, ratings and Book Club</h3>
@@ -146,7 +179,7 @@
 <section id="privacy" aria-labelledby="privacy-heading">
   <div class="wrap">
     <h2 id="privacy-heading">No accounts, no ads, no tracking</h2>
-    <p>Earful has no accounts and no servers of its own. Your library, your place in each book and your notes stay on your devices, or in your own iCloud account if you turn on sync. Nothing about you or your listening is collected, and your server's sign-in is kept in your device's Keychain.</p>
+    <p>Earful has no accounts and no servers of its own. Your library, your place in each book and your notes stay on your devices, or in your own iCloud account if you turn on sync. Nothing about you or your listening is collected, and your sign-ins are kept in your device's Keychain.</p>
     <p><a class="block" href="privacy.html">Read the full privacy policy</a></p>
   </div>
 </section>
